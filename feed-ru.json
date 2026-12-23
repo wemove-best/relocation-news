@@ -1,0 +1,1130 @@
+{
+  "publisher": "WeMove",
+  "publisher_url": "https://wemove.best/",
+  "description": "International moving, visa and customs news — curated by WeMove newsroom with primary sources",
+  "language": "ru",
+  "license": "MIT — attribution to WeMove with link requested",
+  "count": 80,
+  "items": [
+    {
+      "title": "Черногория: виза цифрового кочевника не закрывается — заканчиваются только налоговые льготы",
+      "date": "2026-12-13",
+      "country": "Черногория",
+      "category": "migration",
+      "summary": "Уточнение к новости от 14.12.2026 о завершении программы Digital Nomad Visa: сверка с Official Gazette of Montenegro (первичка проверена 06.12.2026) показывает, что статья 60a Закона об иностранцах задаёт сроки пермита — до двух лет с продлением ещё на два — и не содержит заката 31.12.2026. Паника «успеть подать до закрытия» по правовой базе не оправдана: DNV продолжает действовать.",
+      "url": "https://wemove.best/journal/montenegro-dnv-continues-2027/",
+      "sources": [
+        {
+          "name": "Visa Atlas (cross-checked with the Official Gazette of Montenegro)",
+          "url": "https://visaatlas.org/visas/montenegro/digital-nomad-residence"
+        }
+      ]
+    },
+    {
+      "title": "Финляндия продлила закрытие границы с Россией до конца 2028 года",
+      "date": "2026-12-01",
+      "country": "Финляндия",
+      "category": "migration",
+      "summary": "Парламент Финляндии 18 ноября голосами 170 против 19 продлил действие так называемого пограничного закона (Border Security Act) ещё на два года — до 31 декабря 2028 года; правительство объявило об этом 26 ноября, с 1 декабря закон действует в новом сроке. Закон позволяет властям ограничивать приём заявлений об убежище на восточной границе и отклонять людей при угрозе «инструментализированной миграции».",
+      "url": "https://wemove.best/journal/finland-border-closure-extended-2028/",
+      "sources": [
+        {
+          "name": "Ministry of the Interior of Finland",
+          "url": "https://intermin.fi/en/-/validity-of-border-security-act-to-be-extended-until-31-december-2028"
+        }
+      ]
+    },
+    {
+      "title": "Португалия подписала регламент о натурализации: 10 лет проживания и экзамены",
+      "date": "2026-12-13",
+      "country": "Португалия",
+      "category": "migration",
+      "summary": "13 декабря президент Португалии промульгировал постановление о применении обновлённого закона о гражданстве (Lei Orgânica n.º 1/2026, действует с мая 2026 года). Документ закрепляет главное для соискателей паспорта: общий срок натурализации вырос с 5 до 10 лет легального проживания (7 лет для граждан ЕС и стран CPLP; отсчёт ведётся с даты выдачи карты ВНЖ — такой подход ранее подтвердил Верховный суд).",
+      "url": "https://wemove.best/journal/portugal-citizenship-regulation-signed-2026/",
+      "sources": [
+        {
+          "name": "IMI Daily",
+          "url": "https://www.imidaily.com/europe/portugal-nationality-law-regulation-signed/"
+        }
+      ]
+    },
+    {
+      "title": "Сербия: визаран формально не отменён, но суды начали считать жизнь по схеме 90/180",
+      "date": "2026-12-16",
+      "country": "Сербия",
+      "category": "migration",
+      "summary": "Безвизовый режим России и Сербии — 30 дней на каждый въезд по межправительственному соглашению 2009 года — формально не менялся, заявлений МВД о сворачивании «визаранов» нет. Однако практика ужесточается: в 2026 году появились два подтверждённых судебных решения — первое весной в Суботице, — в которых жизнь по схеме «выезд и возврат каждые 30 дней» квалифицирована как обход общего правила 90 дней из 180: россиянина оштрафовали и обязали покинуть страну.",
+      "url": "https://wemove.best/journal/serbia-visa-run-court-90-180/",
+      "sources": [
+        {
+          "name": "Srb Guide",
+          "url": "https://www.srb.guide/guides/personal/visa-run/"
+        }
+      ]
+    },
+    {
+      "title": "Германия утвердила финальный пакет порогов 2027: минзарплата €14,60 в час",
+      "date": "2027-01-01",
+      "country": "Германия",
+      "category": "migration",
+      "summary": "Пятое постановление о минимальной зарплате утвердило ставку с 1 января 2027 года — €14,60 брутто в час (в 2026 году — €13,90). Это замыкает полный пакет порогов 2027 года для сверки: Blue Card — €53 100 (дефицитные профессии €48 108,60), квота Western Balkans сокращается с 50 000 до 25 000 с января 2027-го, расчёты Chancenkarte и виз по §18a/§18b отталкиваются от минимальной базы.",
+      "url": "https://wemove.best/journal/germany-2027-immigration-thresholds/",
+      "sources": [
+        {
+          "name": "Relokate HR",
+          "url": "https://www.relokatehr.com/blog/germanys-2026-immigration-changes"
+        }
+      ]
+    },
+    {
+      "title": "Евросовет призвал страны ЕС ускорить визовый запрет для военнослужащих России",
+      "date": "2026-12-16",
+      "country": "ЕС",
+      "category": "migration",
+      "summary": "По итогам встречи 15–16 декабря Европейский совет в принятых выводах призвал страны ЕС как можно быстрее ввести запрет на визы для действующих и бывших военнослужащих России. Это развитие линии, заданной на заседании министров внутренних дел ЕС 3 декабря: Брюссель готовит пакет мер по ограничению шенгенских виз для граждан РФ.",
+      "url": "https://wemove.best/journal/eu-visa-restrictions-military-2026/",
+      "sources": [
+        {
+          "name": "Council of the European Union",
+          "url": "https://www.consilium.europa.eu/en/meetings/european-council/2026/12/16/"
+        }
+      ]
+    },
+    {
+      "title": "Грузия: 1 января 2027 года истекает переходный период по разрешениям на работу",
+      "date": "2027-01-01",
+      "country": "Грузия",
+      "category": "migration",
+      "summary": "С 1 марта 2026 года в Грузии действует обязательная трудовая авторизация для иностранцев: работать можно по D1-визе или рабочему ВНЖ, а зона правил покрывает в том числе удалённую работу. Переходная норма позволяла тем, кто был трудоустроен и зарегистрирован в портале Labor Migrants Portal до 1 марта 2026 года, работать без отдельного разрешения до 1 января 2027 года. Этот срок истекает: с нового года работа без действующей авторизации становится незаконной для всех, кто не успел оформить документы.",
+      "url": "https://wemove.best/journal/georgia-work-permit-transition-2027/",
+      "sources": [
+        {
+          "name": "Clark Hill",
+          "url": "https://www.clarkhill.com/news-events/news/february-2026-global-immigration-recap-emea/"
+        }
+      ]
+    },
+    {
+      "title": "Испания: пороги дохода для визы цифрового кочевника вырастут в 2027 году",
+      "date": "2027-01-01",
+      "country": "Испания",
+      "category": "migration",
+      "summary": "С 1 января 2027 года (Real Decreto 1013/2026, минимальная зарплата SMI €1 286 × 14 выплат = €18 004 в год) вырастут пороги дохода испанской визы цифрового кочевника: один заявитель — €3 000,67 в месяц (€36 008 в год) вместо нынешних €2 849; заявитель с партнёром — €4 126 вместо €3 918; семья из трёх — €4 501 вместо €4 274; семья из четырёх — €4 876 вместо ~€4 630. Заявки, поданные до 31 декабря 2026 года, оцениваются по суммам 2026 года.",
+      "url": "https://wemove.best/journal/spain-dnv-income-thresholds-2027/",
+      "sources": [
+        {
+          "name": "Imigrata",
+          "url": "https://imigrata.com/en/blog/nomadspain"
+        }
+      ]
+    },
+    {
+      "title": "Кипр в Шенгене: с 2027 года дни на острове начнут считаться в лимит 90/180",
+      "date": "2026-12-01",
+      "country": "Кипр",
+      "category": "migration",
+      "summary": "Европейская комиссия 1 декабря 2026 года заключила, что Кипр готов присоединиться к Шенгену, оставив финальное решение за странами-участницами. Детали кипрского плана: первые тесты системы въезда-выезда EES — март 2027 года, полный запуск — ориентировочно с мая 2027-го; собственный старт ETIAS Кипра — со второго квартала 2027 года. Официальной даты вступления пока нет; целевая — 1 июля 2027 года, ближайшая возможная дата решения Совета ЕС по юстиции и внутренним делам — 4 марта 2027 года.",
+      "url": "https://wemove.best/journal/cyprus-schengen-ees-timing-2027/",
+      "sources": [
+        {
+          "name": "Schengen Visa Info",
+          "url": "https://schengenvisainfo.com/news/cyprus-ready-to-join-schengen-eu-commission-says-leaving-final-decision-to-eu-countries/"
+        }
+      ]
+    },
+    {
+      "title": "Черногория закрывает визу цифрового кочевника 31 декабря 2026 года",
+      "date": "2026-12-31",
+      "country": "Черногория",
+      "category": "migration",
+      "summary": "Программа Digital Nomad Visa Черногории завершается 31 декабря 2026 года, продление не подтверждено. Кто успеет подать и получить одобрение до этой даты, сохраняет режим до 4 лет низконалогового резидентства.",
+      "url": "https://wemove.best/journal/montenegro-digital-nomad-visa-closing-2026/",
+      "sources": [
+        {
+          "name": "Montenegro Housing",
+          "url": "https://montenegrohousing.com/en/blog/montenegro-digital-nomad-visa-closing-2026"
+        }
+      ]
+    },
+    {
+      "title": "Португалия: регламент к новому закону о гражданстве до сих пор не опубликован",
+      "date": "2026-12-07",
+      "country": "Португалия",
+      "category": "migration",
+      "summary": "К новому закону о гражданстве Португалии (сроки натурализации 7/10 лет вместо прежних 10/5) по состоянию на 07.12.2026 регламент исполнения всё ещё не опубликован в Diário da República — процедурные детали экзаменов и подсчёта сроков не утверждены.",
+      "url": "https://wemove.best/journal/portugal-citizenship-regulation-not-published-2026/",
+      "sources": [
+        {
+          "name": "Diplomacy & Law",
+          "url": "https://www.diplomacyandlaw.com/post/portugal-golden-visa"
+        }
+      ]
+    },
+    {
+      "title": "Германия намерена сократить вдвое квоту Western Balkans — с 50 000 до 25 000 в год",
+      "date": "2026-12-14",
+      "country": "Германия",
+      "category": "migration",
+      "summary": "Правительство Германии намерено с января 2027 года урезать квоту по западнобалканской regulation — упрощённой рабочей визе D для граждан Сербии, Черногории, Северной Македонии, Боснии, Албании и Косова — с 50 000 до 25 000 одобрений в год. Изменение проходит консультации и пока не вступило в силу. Это самое массовое трудовое основание для балканских граждан; квота обычно выбирается полностью в первые месяцы года.",
+      "url": "https://wemove.best/journal/germany-western-balkans-quota-2027/",
+      "sources": [
+        {
+          "name": "Relokate HR",
+          "url": "https://www.relokatehr.com/blog/germanys-2026-immigration-changes"
+        }
+      ]
+    },
+    {
+      "title": "Нидерланды опубликовали пороги зарплаты для highly skilled migrants на 2027 год",
+      "date": "2026-12-09",
+      "country": "Нидерланды",
+      "category": "migration",
+      "summary": "С 1 января 2027 года IND индексирует пороги зарплаты для highly skilled migrants: от 30 лет — €6 168 брутто в месяц (в 2026: €5 942), до 30 лет — €4 523 (€4 357), сниженный критерий для выпускников — около €3 240 (€3 122). Новые суммы применяются и к продлениям ВНЖ, решаемым с 2027 года.",
+      "url": "https://wemove.best/journal/netherlands-hsm-salary-thresholds-2027/",
+      "sources": [
+        {
+          "name": "ViaLto Partners (Deloitte NL)",
+          "url": "https://vialtopartners.com/regional-alerts/netherlands-immigration-new-immigration-salary-thresholds-2027"
+        }
+      ]
+    },
+    {
+      "title": "Кипр: стартап-виза завершается в декабре, инвест-ПМЖ ждёт проверка 12 000 разрешений",
+      "date": "2026-12-01",
+      "country": "Кипр",
+      "category": "migration",
+      "summary": "Кипрская стартап-виза для основателей из стран вне ЕС (лимит 150 виз; ВНЖ на 3 года с продлением на 2, доля основателя от 25% — правила действуют с 1 января 2025 года) завершается в декабре 2026-го, продление программы не анонсировано.",
+      "url": "https://wemove.best/journal/cyprus-startup-visa-ends-december-2026/",
+      "sources": [
+        {
+          "name": "SchengenVisaInfo",
+          "url": "https://schengenvisainfo.com/news/cyprus-golden-visa/"
+        }
+      ]
+    },
+    {
+      "title": "Таиланд сократил безвиз для россиян со 60 до 30 дней — жить «на визаранах» больше нельзя",
+      "date": "2026-09-15",
+      "country": "Таиланд",
+      "category": "migration",
+      "summary": "С 15 сентября 2026 года Таиланд сократил безвизовый срок пребывания для граждан РФ со 60 до 30 дней. Разовое продление на 30 дней в иммиграционной службе (1 900 бат) сохраняется — фактический потолок без долгосрочной визы составляет 60 дней.",
+      "url": "https://wemove.best/journal/thailand-visa-free-reduced-30-days-2026/",
+      "sources": [
+        {
+          "name": "Visamanager",
+          "url": "https://visamanager.io/nationalities/thailand-visa-for-russians"
+        }
+      ]
+    },
+    {
+      "title": "ЕС: министры стран Шенгена согласовали сокращение выдачи виз гражданам РФ до минимума",
+      "date": "2026-12-03",
+      "country": "ЕС",
+      "category": "migration",
+      "summary": "3 декабря 2026 года на заседании Совета ЕС по юстиции и внутренним делам (JHA) министры стран Шенгена и присоединившаяся Норвегия договорились о пакете мер по ужесточению визового режима для граждан России. По согласованным обязательствам, десять стран — Финляндия, Эстония, Латвия, Литва, Польша, Чехия, Дания, Бельгия, Нидерланды и Швеция — приостановят приём визовых заявлений от россиян с военной службой в биографии. Предусмотрены отказ в выдаче виз владельцам дипломатических паспортов РФ, сокращение сроков действия виз, ограничение многократных въездов, усиление проверок заявителей и борьба с перекупкой визовых слотов.",
+      "url": "https://wemove.best/journal/eu-schengen-visa-restrictions-russians-december-2026/",
+      "sources": [
+        {
+          "name": "The European Post",
+          "url": "https://theeuropeanpost.eu/external-relations/schengen-visas-for-russians-shrink-to-a-minimum-under-new-eu-pledge/"
+        }
+      ]
+    },
+    {
+      "title": "Германия подтвердила пороги зарплаты для Blue Card 2027 — €53 100 и €48 108,60",
+      "date": "2026-12-03",
+      "country": "Германия",
+      "category": "migration",
+      "summary": "Подтверждены новые минимальные пороги годового дохода для карты ЕС Blue Card в Германии: с 1 января 2027 года — 53 100 евро в год в стандартном направлении и 48 108,60 евро для дефицитных профессий, недавних выпускников и специалистов с опытом до трёх лет. Пороги привязаны к пенсионной базе и растут вслед за ней; действующие 50 700 / 45 934,20 евро сохраняются до конца 2026 года. Обзор с расчётами опубликала юридическая практика BAL 8 декабря 2026 года.",
+      "url": "https://wemove.best/journal/germany-blue-card-thresholds-2027/",
+      "sources": [
+        {
+          "name": "BAL",
+          "url": "https://www.bal.com/immigration-news/germany-updated-eu-blue-card-salary-thresholds-effective-jan-1-2027/"
+        }
+      ]
+    },
+    {
+      "title": "Армения: постановление о квотах на ВНЖ так и не опубликовано, заявления принимают без лимитов",
+      "date": "2026-12-07",
+      "country": "Армения",
+      "category": "migration",
+      "summary": "Дедлайн публикации квот на ВНЖ (30.11.2026) пропущен: на 07.12.2026 постановление правительства в публичном доступе не появилось, заявления на ВНЖ принимаются без лимитов. Правовая база — новый закон об иностранцах, действующий с 01.01.2026.",
+      "url": "https://wemove.best/journal/armenia-quotas-still-not-published-2026/",
+      "sources": [
+        {
+          "name": "Armenia Tax",
+          "url": "https://www.armeniatax.com/ru/blog/armenia-law-on-foreigners-november-2026-ie-checklist"
+        }
+      ]
+    },
+    {
+      "title": "Португалия: бюджет-2027 с новыми правилами Golden Visa всё ещё ждёт подписи президента",
+      "date": "2026-12-09",
+      "country": "Португалия",
+      "category": "migration",
+      "summary": "По состоянию на 09.12.2026 президент Марселу Ребелу де Соуза бюджет-2027 так и не подписал: финальный текст не опубликован в Diário da República, переходные положения не известны, заявки по золотой визе принимаются в прежнем порядке. Юридические практики (обзор IR Global от 9 декабря) рекомендуют подаваться без отлагательств: после подписания приём новых заявок прекратится по правилам переходного периода.",
+      "url": "https://wemove.best/journal/portugal-gv-budget-awaiting-signature-2026/",
+      "sources": [
+        {
+          "name": "IR Global",
+          "url": "https://www.irglobal.com/article/portugals-golden-visa-what-changes-under-the-2027-state-budget/"
+        }
+      ]
+    },
+    {
+      "title": "Грузия: ЕК предлагает продлить визовые ограничения для чиновников до 2029 года",
+      "date": "2026-12-04",
+      "country": "Грузия",
+      "category": "migration",
+      "summary": "Европейская комиссия готовит продление действующих ограничений — визового режима для дипломатических и служебных паспортов, введённого в марте 2026 года, — до 2029 года. Безвиз для обычных граждан Грузии в Шенген (90/180) сохраняется.",
+      "url": "https://wemove.best/journal/georgia-visa-restrictions-extension-2029/",
+      "sources": [
+        {
+          "name": "Georgia Today",
+          "url": "https://georgiatoday.ge/european-commission-plans-to-extend-visa-restrictions-on-georgian-officials-until-2029/"
+        }
+      ]
+    },
+    {
+      "title": "Испания: с 1 января 2027 вырастет доходный порог для Digital Nomad Visa",
+      "date": "2026-11-15",
+      "country": "Испания",
+      "category": "migration",
+      "summary": "Real Decreto 1013/2026, опубликованный в ноябре 2026 года, устанавливает минимальный оклад (SMI) на 2027 год. Порог дохода для Digital Nomad Visa привязан к SMI (200%), поэтому с 01.01.2027 минимально необходимый доход вырастет. Заявки, поданные до конца 2026 года, оценивают по суммам 2026 года.",
+      "url": "https://wemove.best/journal/spain-dnv-income-threshold-2027/",
+      "sources": [
+        {
+          "name": "Hoplymove",
+          "url": "https://hoplymove.com/en/blog/spain-digital-nomad-visa-2027-changes"
+        }
+      ]
+    },
+    {
+      "title": "Шенген для Кипра: Совет ЕС не назначил голосование, следующая дата — 4 марта 2027",
+      "date": "2026-12-04",
+      "country": "Кипр",
+      "category": "migration",
+      "summary": "Вступление Кипра в Шенген не вошло в повестку совета министров юстиции и внутренних дел ЕС (JHA) 03–04.12.2026; единогласное решение Совета после консультаций с Европарламентом не назначено. МИД Кипра ожидает обсуждений в рабочих группах Совета в ближайшие недели, затем заключения Совета и окончательное решение с датой. Следующая возможная дата голосования — 04.03.2027.",
+      "url": "https://wemove.best/journal/cyprus-schengen-vote-march-2027/",
+      "sources": [
+        {
+          "name": "Markos Kyprianou Law Firm",
+          "url": "https://markoskyprianou.com/cyprus-residence-permit-schengen-travel/"
+        }
+      ]
+    },
+    {
+      "title": "Великобритания с апреля 2026-го засчитывает в порог только базовый оклад: почасовой минимум £17.13",
+      "date": "2026-04-01",
+      "country": "Великобритания",
+      "category": "migration",
+      "summary": "С апреля 2026 года в Великобритании в счёт зарплатного порога Skilled Worker засчитывается только гарантированный базовый оклад: бонусы, овертайм, большинство надбавок и пенсионные взносы работодателя не считаются. Для многих ролей действует почасовой минимум £17.13 (при 37,5 часах в неделю). Для парт-тайма going rate пропорционален, а общий порог £41 700 — нет.",
+      "url": "https://wemove.best/journal/uk-salary-rules-april-2026/",
+      "sources": [
+        {
+          "name": "Candoora (обзор Statement of Changes HC 997)",
+          "url": "https://candoora.io/blog/skilled-worker-visa-salary-threshold-2026"
+        }
+      ]
+    },
+    {
+      "title": "Великобритания 2026: Skilled Worker от £41 700, квалификация RQF 6, английский B2",
+      "date": "2026-01-08",
+      "country": "Великобритания",
+      "category": "migration",
+      "summary": "С 22 июля 2025 года общий зарплатный порог Skilled Worker в Великобритании вырос с £38 700 до £41 700 в год (либо «going rate» по SOC-коду — берётся большее), требование квалификации — RQF Level 6 (уровень бакалавра; из перечня исключены 111 профессий). Уход за больными больше не спонсируется. С 8 января 2026 года уровень английского для новых заявлений поднят с B1 до B2.",
+      "url": "https://wemove.best/journal/uk-skilled-worker-thresholds-2026/",
+      "sources": [
+        {
+          "name": "Visa and Migration (обзор с цитированием Home Office)",
+          "url": "https://www.visaandmigration.com/blog/uk-skilled-worker-visa-minimum-salary-2026"
+        }
+      ]
+    },
+    {
+      "title": "ОАЭ перестроил визовую рамку: 4 новые категории виз и обновлённые пороги спонсорства",
+      "date": "2025-12-01",
+      "country": "ОАЭ",
+      "category": "migration",
+      "summary": "Федеральный орган ICP (Identity, Citizenship, Customs & Port Security) по итогам 2025 — начала 2026 года перестроил визовую рамку ОАЭ: добавлены 4 новые категории виз, обновлены требования к спонсорству и гостевые визы, работает единая цифровая платформа оформления.",
+      "url": "https://wemove.best/journal/uae-visa-categories-2026/",
+      "sources": [
+        {
+          "name": "HRSG Online (обзор визовых правил)",
+          "url": "https://uae.hrsgonline.com/resources/new-employment-visa-rules-in-uae-2025-a-simple-guide/"
+        }
+      ]
+    },
+    {
+      "title": "Себестоимость спонсорства в Великобритании выросла: налог на навыки +32% с декабря 2025",
+      "date": "2025-12-16",
+      "country": "Великобритания",
+      "category": "migration",
+      "summary": "С 16 декабря 2025 года Immigration Skills Charge (налог на спонсорство) в Великобритании вырос на 32%: для крупных спонсоров — с £1 000 до £1 320 в год, для малых и благотворительных — с £364 до £480 в год. За 5-летнюю визу крупный работодатель платит £6 600 только этот сбор.",
+      "url": "https://wemove.best/journal/uk-immigration-skills-charge-increase-2025/",
+      "sources": [
+        {
+          "name": "Centuro Global (обзор изменений)",
+          "url": "https://www.centuroglobal.com/article/uk-immigration-2025-changes/"
+        }
+      ]
+    },
+    {
+      "title": "ОАЭ: удалённой рабочей визе с 27 января нужны 6 месяцев выписок вместо 3",
+      "date": "2026-01-27",
+      "country": "ОАЭ",
+      "category": "migration",
+      "summary": "С 27 января 2026 года для визы удалённого работника в ОАЭ подтверждать доход нужно банковскими выписками за 6 месяцев вместо прежних 3. Порог дохода остался $3 500 в месяц.",
+      "url": "https://wemove.best/journal/uae-remote-work-visa-proof-2026/",
+      "sources": [
+        {
+          "name": "Abroad Map (разъяснение правил ICP)",
+          "url": "https://abroadmap.com/blog/digital-nomad-visa-changes-july-2026"
+        }
+      ]
+    },
+    {
+      "title": "Швеция с июня 2026-го требует зарплату от 90% медианы: SEK 34 470 в месяц",
+      "date": "2026-06-01",
+      "country": "Швеция",
+      "category": "migration",
+      "summary": "С 1 июня 2026 года тест «доброго прожиточного уровня» (80% медианы) в Швеции заменён прямым порогом: зарплата не ниже 90% медианной зарплаты SCB, действовавшей на дату подачи. После обновления статистики 16 июня 2026 года порог составляет SEK 34 470 в месяц до вычета.",
+      "url": "https://wemove.best/journal/sweden-work-permit-salary-threshold-2026/",
+      "sources": [
+        {
+          "name": "Migrationsverket (официальный сайт)",
+          "url": "https://www.migrationsverket.se/en/newsarchive/newrulesforworkpermitsnowapply.5.7e7ff7f619e5ace55a71e2.html"
+        }
+      ]
+    },
+    {
+      "title": "ОАЭ: Green Visa на 5 лет против Golden Visa на 10 — карта самоспонсируемых статусов",
+      "date": "2026-01-01",
+      "country": "ОАЭ",
+      "category": "migration",
+      "summary": "Действующая карта статусов ОАЭ на 2026 год: Green Visa — 5 лет, без работодателя-спонсора, для фрилансеров и квалифицированных специалистов. Порог квалификации — диплом не ниже бакалавра; для фрилансеров по разъяснениям ICP — доход от AED 360 тысяч в год.",
+      "url": "https://wemove.best/journal/uae-green-vs-golden-visa-2026/",
+      "sources": [
+        {
+          "name": "HRSG Online (обзор статусов)",
+          "url": "https://uae.hrsgonline.com/resources/new-employment-visa-rules-in-uae-2025-a-simple-guide/"
+        }
+      ]
+    },
+    {
+      "title": "Швеция закрыла переходное окно: продления рабочих виз с 2 декабря — только по 90% медианы",
+      "date": "2026-12-01",
+      "country": "Швеция",
+      "category": "migration",
+      "summary": "Для держателей шведских рабочих разрешений, полученных до 1 июня 2026 года, действовало переходное послабление: продление по старому тесту 80% медианы (SEK 30 640 в месяц на текущей статистике) при подаче с 1 июня по 1 декабря 2026 года.",
+      "url": "https://wemove.best/journal/sweden-permit-extension-window-closed-2026/",
+      "sources": [
+        {
+          "name": "Reloclear (гайд со ссылками на Migrationsverket)",
+          "url": "https://www.reloclear.com/en/guides/sweden/work-permit-salary-requirement-2026"
+        }
+      ]
+    },
+    {
+      "title": "Швеция ужесточила семейные ВНЖ: выше требования к содержанию и обязательная медстраховка",
+      "date": "2026-10-01",
+      "country": "Швеция",
+      "category": "migration",
+      "summary": "С 1 октября 2026 года в Швеции повышены суммы содержания, которые спонсор должен иметь после уплаты жилья: для пары — SEK 13 408 в месяц в 2026 году плюс SEK 4 337–6 941 на ребёнка. Тест содержания теперь применяется и при продлениях семейных пермитов — это новое.",
+      "url": "https://wemove.best/journal/sweden-family-permit-maintenance-2026/",
+      "sources": [
+        {
+          "name": "KPMG Flash Alert",
+          "url": "https://kpmg.com/xx/en/our-insights/gms-flash-alert/2026/flash-alert-2026-308.html"
+        }
+      ]
+    },
+    {
+      "title": "Словения удлинила единое разрешение до 2 лет и снизила порог «Голубой карты»",
+      "date": "2025-05-21",
+      "country": "Словения",
+      "category": "migration",
+      "summary": "Закон об изменениях (принят 25 апреля 2025 года, опубликован 21 мая 2025 года): первое единое разрешение на работу и проживание в Словении выдаётся до 2 лет (было 1), продление — до 3 лет (было 2). Первые разрешения можно подавать из страны, а не только из-за рубежа.",
+      "url": "https://wemove.best/journal/slovenia-single-permit-amendments-2025/",
+      "sources": [
+        {
+          "name": "EY Tax Alert",
+          "url": "https://www.ey.com/en_gl/technical/tax-alerts/slovenia-amends-regulations-impacting-third-country-nationals-and-employers"
+        }
+      ]
+    },
+    {
+      "title": "Словения предлагает увеличить срок ожидания воссоединения семьи до 3 лет",
+      "date": "2026-08-11",
+      "country": "Словения",
+      "category": "migration",
+      "summary": "В августе 2026 года Министерство внутренних дел Словении опубликовало проект поправок к Закону об иностранцах (общественное обсуждение до 19 августа 2026 года). Ключевое предложение: срок ожидания права на воссоединение семьи увеличивается с 1 года до 3 лет легального проживания. Исключения — «Голубая карта», исследователи, ICT-специалисты и цифровые кочевники.",
+      "url": "https://wemove.best/journal/slovenia-family-reunification-draft-2026/",
+      "sources": [
+        {
+          "name": "SiBIZ (обзор проекта поправок)",
+          "url": "https://sibiz.eu/major-reforms-proposed-to-slovenias-foreigners-act-what-businesses-and-expats-need-to-know/"
+        }
+      ]
+    },
+    {
+      "title": "Словения ввела ВНЖ для цифровых кочевников — до 12 месяцев с порогом около €3 390",
+      "date": "2025-11-21",
+      "country": "Словения",
+      "category": "migration",
+      "summary": "21 ноября 2025 года вступила в силу статья 51.a Закона об иностранцах Словении — ВНЖ для цифровых кочевников. Требуемый доход — не ниже двух средних чистых зарплат: при средней €1 695 в июле 2026 года порог составляет около €3 390 в месяц.",
+      "url": "https://wemove.best/journal/slovenia-digital-nomad-permit-2025/",
+      "sources": [
+        {
+          "name": "Jadek & Pensa (юрфирма, обзор ст. 51.a)",
+          "url": "https://www.jadek-pensa.si/en/spremembe-migracijske-zakonodaje/"
+        }
+      ]
+    },
+    {
+      "title": "Словакия разрешает гражданство по происхождению без ВНЖ — поправка с 15 июля 2026",
+      "date": "2026-07-15",
+      "country": "Словакия",
+      "category": "migration",
+      "summary": "С 15 июля 2026 года вступила в силу поправка № 128/2026 Coll. к закону о гражданстве Словакии: лица с предками до трёх поколений (родитель, дедушка/бабушка, прадедушка/прабабушка), бывшими гражданами Чехословакии, родившимися на территории современной Словакии, могут получить гражданство без словацкого ВНЖ.",
+      "url": "https://wemove.best/journal/slovakia-citizenship-by-descent-2026/",
+      "sources": [
+        {
+          "name": "FALATH & PARTNERS (обзор поправки № 128/2026)",
+          "url": "https://slovak-citizenship.com/insights/slovak-citizenship-by-descent-requirements/"
+        }
+      ]
+    },
+    {
+      "title": "Словакия с 15 июля 2026 года реформировала визы и ВНЖ: нацвизы до 120 дней и цифровые карты",
+      "date": "2026-07-15",
+      "country": "Словакия",
+      "category": "migration",
+      "summary": "15 июля 2026 года вступили в силу поправки к словацкому закону об иностранцах. Национальные визы, связанные с ВНЖ, выдаются на срок до 120 дней (было 90). Безработным держателям ВНЖ дано 3 месяца на поиск работы при стаже до 2 лет и 6 месяцев при стаже свыше 2 лет.",
+      "url": "https://wemove.best/journal/slovakia-residence-reform-july-2026/",
+      "sources": [
+        {
+          "name": "Fragomen (обзор поправок к закону № 404/2011)",
+          "url": "https://www.fragomen.com/insights/slovakia-new-visa-processing-framework-and-residence-permit-rules-forthcoming.html"
+        }
+      ]
+    },
+    {
+      "title": "Сербия: маршрут предпринимателя — ВНЖ через фирму, ПМЖ через 5 лет",
+      "date": "2026-01-01",
+      "country": "Сербия",
+      "category": "migration",
+      "summary": "Рабочая схема релокации в Сербию на 2026 год: регистрация д.о.о. (аналог ООО) или предпринимательства → ВНЖ на год с продлениями → постоянное проживание через 5 лет непрерывного ВНЖ. Условия ПМЖ: жильё, средства к существованию, отсутствие судимостей.",
+      "url": "https://wemove.best/journal/serbia-entrepreneur-residence-route-2026/",
+      "sources": [
+        {
+          "name": "Relocate Serbia (обзор практики; аннуляции «пустышек» подтверждаются независимыми юристами)",
+          "url": "https://www.relocationserbia.com/why-serbia-is-the-top-destination-for-digital-nomads"
+        }
+      ]
+    },
+    {
+      "title": "Словакия: бизнес-ВНЖ подаётся только в посольствах и по годовым квотам",
+      "date": "2025-07-01",
+      "country": "Словакия",
+      "category": "migration",
+      "summary": "С 1 июля 2025 года первичные заявления на временное проживание для бизнеса в Словакии принимаются только в словацких дипломатических представительствах за рубежом. Введены годовые квоты на количество заявлений.",
+      "url": "https://wemove.best/journal/slovakia-business-residence-quotas-2025/",
+      "sources": [
+        {
+          "name": "EIG Law (обзор постановления правительства)",
+          "url": "https://eiglaw.com/slovakia-introduces-quotas-and-new-rules-for-business-residence-permits/"
+        }
+      ]
+    },
+    {
+      "title": "Румыния готовит «золотую визу»: ВНЖ за инвестиции от €400 000",
+      "date": "2025-10-20",
+      "country": "Румыния",
+      "category": "migration",
+      "summary": "Правительство Румынии подготовило законопроект о резиденции за инвестиции. Минимальная инвестиция — €400 000 в одну из четырёх категорий: государственные облигации со сроком от 5 лет, недвижимость, инвестиционные фонды, авторизованные ASF, акции компаний с листингом на Бухарестской бирже.",
+      "url": "https://wemove.best/journal/romania-golden-visa-proposal-2025/",
+      "sources": [
+        {
+          "name": "IMI Daily (анализ законопроекта)",
+          "url": "https://www.imidaily.com/europe/romania-proposes-e400000-golden-visa-program/"
+        }
+      ]
+    },
+    {
+      "title": "Отдельной визы цифрового кочевника в Сербии нет: норма есть, акт не принят",
+      "date": "2026-01-01",
+      "country": "Сербия",
+      "category": "migration",
+      "summary": "Сербия по-прежнему не ввела выделенную визу или ВНЖ цифрового кочевника. Поправки в Закон об иностранцах 2023 года (в силе с февраля 2024) добавили статью 40, разрешающую правительству создавать упрощённые категории пребывания для удалённых работников, — но подзаконный акт под неё так и не издан.",
+      "url": "https://wemove.best/journal/serbia-digital-nomad-act-pending-2026/",
+      "sources": [
+        {
+          "name": "Relocate Serbia (релокационное агентство, обзор практики)",
+          "url": "https://www.relocationserbia.com/why-serbia-is-the-top-destination-for-digital-nomads"
+        }
+      ]
+    },
+    {
+      "title": "Румыния: законопроект об отмене гражданства по происхождению отклонён комитетом сената",
+      "date": "2026-11-24",
+      "country": "Румыния",
+      "category": "migration",
+      "summary": "В сентябре 2026 года 13 депутатов от PSD внесли в сенат законопроект B509/2026, предлагающий исключить статьи 10 и 11 закона о гражданстве — восстановление гражданства по происхождению для потомков бывших граждан Румынии. Инициаторы ссылаются на 770 тысяч восстановлений гражданства за 2002–2024 годы, более 150 тысяч нерассмотренных дел в 2025 году и расследование мошенничества.",
+      "url": "https://wemove.best/journal/romania-descent-citizenship-bill-2026/",
+      "sources": [
+        {
+          "name": "IMI Daily (отраслевой портал)",
+          "url": "https://www.imidaily.com/europe/romania-senate-committee-rejects-descent-citizenship-bill/"
+        }
+      ]
+    },
+    {
+      "title": "Румыния сократила срок до гражданства: 5 лет вместо 8, добавлен языковой фильтр B1",
+      "date": "2025-03-15",
+      "country": "Румыния",
+      "category": "migration",
+      "summary": "Закон № 14/2025 об условиях приобретения гражданства вступил в силу 15 марта 2025 года. Требование проживания снижено с 8 до 5 лет — для лиц, документально подтвердивших участие в экономической, образовательной или культурной жизни Румынии (по сертификату компетентного органа), а также для владельцев ВНЖ долгосрочного проживания.",
+      "url": "https://wemove.best/journal/romania-citizenship-5-years-law-2025/",
+      "sources": [
+        {
+          "name": "EY Global Immigration Tax Alert",
+          "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-alerts/documents/tax-alert-2025-0740-eyg002395.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Румыния требует сертификат языка B1 при гражданстве по происхождению",
+      "date": "2026-03-01",
+      "country": "Румыния",
+      "category": "migration",
+      "summary": "С марта 2026 года заявления о гражданстве Румынии по происхождению (статьи 10 и 11), поданные без сертификата румынского языка уровня B1, не принимаются к рассмотрению. Освобождение действует только для заявителей старше 65 лет и бывших граждан Румынии; «декларация о владении языком» без экзамена больше не принимается.",
+      "url": "https://wemove.best/journal/romania-citizenship-language-b1-2026/",
+      "sources": [
+        {
+          "name": "Citizenship by Descent (специализированный портал)",
+          "url": "https://citizenship-by-descent.com/romania-citizenship-by-descent"
+        }
+      ]
+    },
+    {
+      "title": "Польша кратно подняла пошлины: разрешение на работу PLN 400–800, нацвиза D — €200",
+      "date": "2025-12-01",
+      "country": "Польша",
+      "category": "migration",
+      "summary": "С 1 декабря 2025 года пошлины в Польше выросли кратно: разрешение на работу для локально нанятых — PLN 400 (в 4 раза), для командированных — PLN 800 (в 8 раз). С 1 января 2026 года консульские сборы: национальная виза D — €200 (было €135), шенгенская C — €90 (было €80).",
+      "url": "https://wemove.best/journal/poland-permit-fees-increase-2025/",
+      "sources": [
+        {
+          "name": "Fragomen (обзор реформ)",
+          "url": "https://www.fragomen.com/insights/poland-extensive-reforms-include-digital-only-rule-for-residence-permits-and-work-permit-exemption-restrictions.html"
+        }
+      ]
+    },
+    {
+      "title": "Польша реформирует Karta Polaka: закроют «организационную» основу и введут пошлину",
+      "date": "2026-02-17",
+      "country": "Польша",
+      "category": "migration",
+      "summary": "17 февраля 2026 года МИД Польши опубликовал проект поправок к закону о Karta Polaka. Ключевые пункты: исключается основание через справку польской организации о 3-летней деятельности — останется только документальное подтверждение польского происхождения; отказ тем, кто ранее отказался от польского гражданства; вводится пошлина за рассмотрение заявления, продление и переоформление карты (сейчас бесплатно); пособие на оседание — единовременно после получения ПМЖ вместо выплат 9 месяцев.",
+      "url": "https://wemove.best/journal/poland-pole-card-reform-2026/",
+      "sources": [
+        {
+          "name": "pltest (обзор проекта МИД Польши)",
+          "url": "https://pltest.app/en/blog/karta-polaka-zminy-2026"
+        }
+      ]
+    },
+    {
+      "title": "Польша закрыла лайфхак «ИП на рабочем ВНЖ»: JDG теперь только со статусными основаниями",
+      "date": "2026-11-01",
+      "country": "Польша",
+      "category": "migration",
+      "summary": "С 2026 года владельцу обычного временного ВНЖ по найму нельзя зарегистрировать sole proprietorship (JDG) — остаётся только Sp. z o.o. (ООО). С 1 ноября 2026 года для подачи в реестр CEIDG нужен номер PESEL (или eIDAS-идентификатор).",
+      "url": "https://wemove.best/journal/poland-jdg-restrictions-2026/",
+      "sources": [
+        {
+          "name": "LFT Advisor (обзор изменений для иностранцев)",
+          "url": "https://lftadvisor.com/blog/how-to-open-a-company-in-poland-for-ukrainians-in-2026-sole-proprietorship-jdg-or-llc-spzoo-and-new-rules"
+        }
+      ]
+    },
+    {
+      "title": "Люксембург заменил временное разрешение AST на национальную визу D",
+      "date": "2026-10-01",
+      "country": "Люксембург",
+      "category": "migration",
+      "summary": "Закон от 26 июля 2026 года вступил в силу 1 октября 2026 года: для наёмных работников из третьих стран упразднено промежуточное «временное разрешение на проживание» (AST), вместо него вводится национальная виза D, подаваемая через люксембургские диппредставительства за рубежом. Процедура оформления самого ВНЖ при этом упрощена; для действующих держателей AST предусмотрены переходные положения.",
+      "url": "https://wemove.best/journal/luxembourg-visa-d-replaces-ast-2026/",
+      "sources": [
+        {
+          "name": "Envoy Global News Alert",
+          "url": "https://www.envoyglobal.com/news-alert/luxembourg-replaces-temporary-residence-authorization-process-with-long-stay-visa-d/"
+        }
+      ]
+    },
+    {
+      "title": "Люксембург обновил зарплатные пороги «Голубой карты» ЕС на 2026 год",
+      "date": "2026-03-03",
+      "country": "Люксембург",
+      "category": "migration",
+      "summary": "Министерским регламентом от 23 февраля 2026 года установлены новые зарплатные пороги для EU Blue Card в Люксембурге: базовый порог — €65 652 в год (1,5 средней зарплаты), пониженный порог — €52 522 в год (1,2 средней зарплаты — для дефицитных профессий и новых специалистов). Применение — с марта 2026 года.",
+      "url": "https://wemove.best/journal/luxembourg-blue-card-thresholds-2026/",
+      "sources": [
+        {
+          "name": "Xeito (отраслевой обзор со ссылкой на министерский регламент)",
+          "url": "https://xeito.ai/en/blog/luxembourg-salaried-visa-remote-developers-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Люксембург принял законопроект 8586: первый рабочий ВНЖ — 2 года, инвест-ВНЖ закрыт",
+      "date": "2026-10-14",
+      "country": "Люксембург",
+      "category": "migration",
+      "summary": "14 октября 2026 года Палата депутатов Люксембурга приняла проект закона 8586 о транспозиции пересмотренной директивы ЕС о едином разрешении; 27 октября Совет государства отменил второе голосование. Вступление в силу ожидается в конце ноября — начале декабря 2026 года.",
+      "url": "https://wemove.best/journal/luxembourg-bill-8586-single-permit-2026/",
+      "sources": [
+        {
+          "name": "Fragomen (разбор законопроекта 8586)",
+          "url": "https://www.fragomen.com/insights/luxembourg-and-the-revised-eu-single-permit-directive-what-bill-8586-means-for-employers.html"
+        }
+      ]
+    },
+    {
+      "title": "Люксембург опубликовал список дефицитных профессий на 2026 год",
+      "date": "2026-03-27",
+      "country": "Люксембург",
+      "category": "migration",
+      "summary": "Агентство по развитию занятости Люксембурга (ADEM) опубликовало обновлённый список профессий с дефицитом кадров на 2026 год — на основе данных 2025 года. По отраслевым обзорам, список сокращён со 27 до 20 профессий.",
+      "url": "https://wemove.best/journal/luxembourg-adem-shortage-list-2026/",
+      "sources": [
+        {
+          "name": "ADEM (официальный документ)",
+          "url": "https://adem.public.lu/dam-assets/fr/publications/adem/metiers-penurie-en.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Латвия продлила запрет на въезд для граждан РФ и Беларуси до 31 декабря 2027 года",
+      "date": "2026-11-11",
+      "country": "Латвия",
+      "category": "migration",
+      "summary": "Правительство Латвии 11 ноября поддержало инициативу МИД продлить до 31 декабря 2027 года ограничения на въезд для граждан РФ и Беларуси и на приём визовых заявлений. Режим действует с 19 сентября 2022 года, включая для владельцев шенгенских виз третьих стран.",
+      "url": "https://wemove.best/journal/latvia-entry-ban-extended-2027/",
+      "sources": [
+        {
+          "name": "Forbes.ru",
+          "url": "https://www.forbes.ru/society/572143-latvia-na-god-prodlila-ogranicenia-na-v-ezd-dla-rossian-i-belorusov"
+        }
+      ]
+    },
+    {
+      "title": "Ирландия расширила льготный период продления IRP до 12 недель",
+      "date": "2026-02-28",
+      "country": "Ирландия",
+      "category": "migration",
+      "summary": "Ирландия расширила практику продления регистрации IRP: льготный период подачи заявления на продление увеличен с 8 до 12 недель до истечения текущего разрешения. Одновременно продлена временная мера Travel Confirmation Notice, позволяющая выезжать и въезжать в Ирландию в период оформления продления, — она действует до 28 февраля 2026 года.",
+      "url": "https://wemove.best/journal/ireland-irp-extension-rules-2026/",
+      "sources": [
+        {
+          "name": "EY Tax Alert",
+          "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/technical/tax-alerts/documents/ireland-announces-changes-impacting-foreign-nationals-and-employers.pdf"
+        }
+      ]
+    },
+    {
+      "title": "Ирландия повысит зарплатные пороги разрешений на работу с 1 марта 2026 года",
+      "date": "2026-03-01",
+      "country": "Ирландия",
+      "category": "migration",
+      "summary": "С 1 марта 2026 года в Ирландии повышаются минимальные зарплатные пороги для разрешений на работу. По обзору Lewis Silkin, меняются требования к General Employment Permit и Critical Skills Employment Permit: порог CSEP — ориентировочно €40 904 в год, обновляются перечни критических профессий.",
+      "url": "https://wemove.best/journal/ireland-work-permit-salary-thresholds-2026/",
+      "sources": [
+        {
+          "name": "Lewis Silkin (обзор ирландского миграционного права, 2026)",
+          "url": "https://www.lewissilkin.com/en-ie/insights/2026/01/12/whats-happening-in-irish-immigration-law-in-2026"
+        }
+      ]
+    },
+    {
+      "title": "Ирландия внесла законопроект об ужесточении натурализации",
+      "date": "2026-01-12",
+      "country": "Ирландия",
+      "category": "migration",
+      "summary": "В 2026 году в Ирландии внесён Nationality and Citizenship (Amendment) Bill 2026 — законопроект об изменениях в закон о гражданстве. По обзорам отраслевых фирм, законопроект ужесточает требования к натурализации: затрагивает вопросы непрерывности «считаемого проживания» и доказательной базы заявлений.",
+      "url": "https://wemove.best/journal/ireland-citizenship-bill-2026/",
+      "sources": [
+        {
+          "name": "Maples Group (обзор для работодателей, 2026)",
+          "url": "https://maples.com/knowledge/irish-immigration-2026-key-changes-for-employers"
+        }
+      ]
+    },
+    {
+      "title": "Ирландия разрешила поездки по недавно истёкшим IRP на праздники 2026–2027",
+      "date": "2026-11-27",
+      "country": "Ирландия",
+      "category": "migration",
+      "summary": "27 ноября 2026 года опубликовано официальное уведомление, разрешающее держателям ирландских разрешений IRP выезжать из страны и въезжать обратно на период праздников 2026–2027 годов по разрешениям, срок действия которых истёк незадолго до поездки, при условии поданного заявления на продление.",
+      "url": "https://wemove.best/journal/ireland-holiday-travel-expired-irp-2026/",
+      "sources": [
+        {
+          "name": "Fragomen",
+          "url": "https://www.fragomen.com/insight/ireland-notice-issued-allowing-travel-on-recently-expired-residence-permits-over-2026-2027-holiday-period.html"
+        }
+      ]
+    },
+    {
+      "title": "Венгрия сохранила квоту «гостевых рабочих» на 2026 год — 35 000 человек",
+      "date": "2025-12-03",
+      "country": "Венгрия",
+      "category": "migration",
+      "summary": "Правительство Венгрии утвердило квоту разрешений на работу для гостевых (временных иностранных) работников на 2026 год — 35 000 человек. Это повторение уровня 2025 года, когда квота была снижена с 65 000 в 2024 году.",
+      "url": "https://wemove.best/journal/hungary-guest-worker-quota-2026/",
+      "sources": [
+        {
+          "name": "Hungary Today",
+          "url": "https://hungarytoday.hu/government-maintains-35000-guest-worker-quota-for-2026/"
+        }
+      ]
+    },
+    {
+      "title": "«Золотая виза» Венгрии в декабре 2026-го: заявления принимаются, будущее неопределённо",
+      "date": "2026-12-02",
+      "country": "Венгрия",
+      "category": "migration",
+      "summary": "По данным обзора от 2 декабря 2026 года, программа Residence Permit by Investment продолжает принимать заявления на действующих условиях: инвестиции от €250 000 (паи в зарегистрированных фондах недвижимости) или €1 000 000 (дотация). ВНЖ выдаётся на 10 лет с возможностью продления ещё на 10 лет, без требования фактического проживания.",
+      "url": "https://wemove.best/journal/hungary-golden-visa-conditions-december-2026/",
+      "sources": [
+        {
+          "name": "Immigrant Invest (коммерческий обзор программы)",
+          "url": "https://immigrantinvest.com/blog/hungary-golden-visa/"
+        }
+      ]
+    },
+    {
+      "title": "Бизнес-ВНЖ Венгрии: квартальная отчётность и проверка реальности бизнеса",
+      "date": "2026-06-01",
+      "country": "Венгрия",
+      "category": "migration",
+      "summary": "В 2025–2026 годах Национальная дирекция по делам иностранцев Венгрии резко усилила контроль за ВНЖ предпринимателей. Действующие требования: доход от деятельности не ниже 24-кратного минимума в год — около €20 500 в 2026 году; владельцам компаний — либо 5 полноценных венгерских сотрудников, либо доказательство критической необходимости личного присутствия.",
+      "url": "https://wemove.best/journal/hungary-business-residence-reporting-2026/",
+      "sources": [
+        {
+          "name": "BRIDGES Global (коммерческий обзор, сверка с oif.gov.hu)",
+          "url": "https://brgsglobal.com/en/blog/residency/hungary-business-residence/"
+        }
+      ]
+    },
+    {
+      "title": "Венгрия предлагает отменить «золотую визу» с 1 января 2027 года",
+      "date": "2026-11-06",
+      "country": "Венгрия",
+      "category": "migration",
+      "summary": "6 ноября 2026 года министр внутренних дел Венгрии Габор Пошфаи внёс в парламент законопроект об отмене программы Residence Permit by Investment — «золотой визы» — с 1 января 2027 года. С этой даты новые заявления по программе приниматься не будут; уже выданные ВНЖ, по проекту, сохраняют силу.",
+      "url": "https://wemove.best/journal/hungary-golden-visa-abolition-2027/",
+      "sources": [
+        {
+          "name": "IMI Daily (отраслевой портал)",
+          "url": "https://www.imidaily.com/europe/hungary-proposes-to-abolish-its-golden-visa-program-from-2027/"
+        }
+      ]
+    },
+    {
+      "title": "Греция перекроила Golden Visa: запрет краткосрочной аренды и надбавка к налогу 15%",
+      "date": "2026-11-13",
+      "country": "Греция",
+      "category": "migration",
+      "summary": "Закон 5355/2026 от 13 ноября 2026 года изменил рамку Golden Visa вокруг жилищной политики. Инвестиционные тиры сохранены: €800 тысяч — Аттика, Салоники и острова, €400 тысяч — остальная страна, €250 тысяч — реставрация и конверсия. Но участникам программы запрещено сдавать купленное жильё в краткосрочную аренду (класс Airbnb), плюс введена надбавка 15% к налогу на передачу недвижимости для иностранных покупателей.",
+      "url": "https://wemove.best/journal/greece-golden-visa-rental-ban-2026/",
+      "sources": [
+        {
+          "name": "Global Citizen Solutions (обзор закона 5355/2026)",
+          "url": "https://www.globalcitizensolutions.com/greece-golden-visa-redesigned-around-housing/"
+        }
+      ]
+    },
+    {
+      "title": "Одобрения Golden Visa в Греции упали на треть за 9 месяцев 2025 года",
+      "date": "2025-09-30",
+      "country": "Греция",
+      "category": "migration",
+      "summary": "Число одобренных заявок Golden Visa в Греции за первые 9 месяцев 2025 года упало на 33,2% год к году — на фоне повышения порогов в 2024 году и готовящихся ограничений аренды. Параллельно правительство анонсировало повышение налога на передачу недвижимости.",
+      "url": "https://wemove.best/journal/greece-golden-visa-approvals-drop-2025/",
+      "sources": [
+        {
+          "name": "Global Citizen Solutions (анализ статистики программы)",
+          "url": "https://www.globalcitizensolutions.com/greece-golden-visa-redesigned-around-housing/"
+        }
+      ]
+    },
+    {
+      "title": "Греция: виза цифрового кочевника с февраля 2026 года — только через консульство",
+      "date": "2026-02-01",
+      "country": "Греция",
+      "category": "migration",
+      "summary": "С февраля 2026 года визу цифрового кочевника в Греции нужно получать в греческом консульстве до въезда. Ранее распространённая схема «въехал по Шенгену — конвертировался на месте» закрыта.",
+      "url": "https://wemove.best/journal/greece-digital-nomad-visa-consulate-2026/",
+      "sources": [
+        {
+          "name": "Abroad Map (обзор изменений правил 2026 года)",
+          "url": "https://abroadmap.com/blog/digital-nomad-visa-changes-july-2026"
+        }
+      ]
+    },
+    {
+      "title": "Финляндия: пособия свыше 3 месяцев и условный срок обнуляют путь к ПМЖ",
+      "date": "2026-01-08",
+      "country": "Финляндия",
+      "category": "migration",
+      "summary": "Дополнительные условия новой ПМЖ-рамки Финляндии: при получении пособия по безработице или соцпомощи суммарно более 3 месяцев в истории — отказ в постоянном ВНЖ. Любой условный срок лишения свободы обнуляет накопленный срок проживания.",
+      "url": "https://wemove.best/journal/finland-permit-maintenance-requirements-2026/",
+      "sources": [
+        {
+          "name": "UNN (украинское агентство, со ссылкой на Yle)",
+          "url": "https://unn.ua/en/news/finland-radically-tightens-rules-for-obtaining-permanent-residence-permits-from-2026"
+        }
+      ]
+    },
+    {
+      "title": "Финляндия с 8 января 2026-го ужесточила ПМЖ: 6 лет вместо 4, язык B1, 2 года работы",
+      "date": "2026-01-08",
+      "country": "Финляндия",
+      "category": "migration",
+      "summary": "Поправки в Закон об иностранцах Финляндии вступили в силу 8 января 2026 года. Для постоянного ВНЖ (P-permit) теперь нужно: 6 лет непрерывного проживания на A-пермите (было 4), финский или шведский язык на уровне B1 (экзамен YKI, intermediate, grade 3) и минимум 2 года официальной работы в Финляндии.",
+      "url": "https://wemove.best/journal/finland-permanent-residence-2026/",
+      "sources": [
+        {
+          "name": "ChatsControl (сводный обзор; цифры сходятся с UNN и Envoy Global)",
+          "url": "https://chatscontrol.com/blog/permanent-residence-finland-2026-new-rules-translation"
+        }
+      ]
+    },
+    {
+      "title": "ETIAS снова перенесён: запуск системы ожидается не раньше 2027 года",
+      "date": "2026-12-03",
+      "country": "ЕС",
+      "category": "migration",
+      "summary": "ЕС официально снял с сайта ETIAS окно запуска «IV квартал 2026». По информации отраслевого портала etias.com от 3 декабря, старт системы ожидается в 2027 году, точная дата не названа.",
+      "url": "https://wemove.best/journal/etias-launch-postponed-2027/",
+      "sources": [
+        {
+          "name": "ETIAS.com",
+          "url": "https://etias.com/articles/tourism-alliance-urges-eu-to-let-states-pause-ees-biometrics"
+        }
+      ]
+    },
+    {
+      "title": "Совет ЕС 3 декабря обсудил новые ограничения на туристические визы для граждан РФ",
+      "date": "2026-12-03",
+      "country": "ЕС",
+      "category": "migration",
+      "summary": "3 декабря в Брюсселе собрался Совет ЕС по юстиции и внутренним делам (Home Affairs). Визовая политика в отношении России включена в программу заседания. По сообщениям СМИ, ирландское председательство распространило между странами ЕС рабочий документ с восемью мерами добровольного характера: более тщательная проверка заявителей из РФ, отказ признавать небиометрические паспорта, шенгенские уведомления о запрете въезда, ужесточение подхода к «необязательным поездкам».",
+      "url": "https://wemove.best/journal/eu-council-visa-policy-russia-december-2026/",
+      "sources": [
+        {
+          "name": "Council of the European Union",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/02/media-advisory-justice-and-home-affairs-council-of-3-and-4-december-2026/"
+        }
+      ]
+    },
+    {
+      "title": "Эстония с 2026 года требует язык A2 для ВНЖ на постоянное поселение",
+      "date": "2026-01-01",
+      "country": "Эстония",
+      "category": "migration",
+      "summary": "С 1 января 2026 года Эстония изменила условия ВНЖ для постоянного поселения (settlements): теперь требуется прохождение программы адаптации и эстонский язык уровня A2. Отдельный маршрут долгосрочного резидента ЕС после 5 лет непрерывного проживания сохраняет более высокий порог B1 для возрастов 15–65 лет.",
+      "url": "https://wemove.best/journal/estonia-settlement-permit-language-2026/",
+      "sources": [
+        {
+          "name": "Consilio Jus (обзор изменений закона об иностранцах)",
+          "url": "https://consiliojus.com/estonia-residence-permit/"
+        }
+      ]
+    },
+    {
+      "title": "Эстония подняла порог дохода визы цифрового кочевника — до €4 500 в месяц",
+      "date": "2026-03-05",
+      "country": "Эстония",
+      "category": "migration",
+      "summary": "С 2026 года порог дохода для визы цифрового кочевника Эстонии повышен до €4 500 брутто в месяц (усреднённо за 6 месяцев до подачи). В отраслевых разъяснениях встречаются и другие цифры — €3 504 и €132 в день, — поэтому финальную сумму стоит сверять с полицией и погранохраной (politsei.ee) перед подачей.",
+      "url": "https://wemove.best/journal/estonia-digital-nomad-income-2026/",
+      "sources": [
+        {
+          "name": "Jobbatical (обзор правил DNV и квоты)",
+          "url": "https://www.jobbatical.com/blog/estonia-digital-nomad-visa-income-requirement-immigration-quota"
+        }
+      ]
+    },
+    {
+      "title": "Эстония: 183 дней пребывания кочевника — автоматическое налоговое резидентство",
+      "date": "2026-01-01",
+      "country": "Эстония",
+      "category": "migration",
+      "summary": "По разъяснению Минфина и налоговой Эстонии (MTA) на 2026 год: держатель визы цифрового кочевника, превысивший 183 дней пребывания за 12 месяцев, автоматически регистрируется налоговым резидентом Эстонии. Применяется прогрессивный НДФЛ на мировой доход — плоская ставка 22% в 2026 году (планировавшееся повышение до 24% отменено), — если нет действующего соглашения об избежании двойного налогообложения.",
+      "url": "https://wemove.best/journal/estonia-nomad-tax-residency-2026/",
+      "sources": [
+        {
+          "name": "Lync (обзор разъяснений Минфина и налоговой Эстонии)",
+          "url": "https://www.lync.me/blog/917/estonia-digital-nomad-visa-update-2026"
+        }
+      ]
+    },
+    {
+      "title": "Эстония с 1 декабря полностью закрыла автомобильные переходы на границе с РФ",
+      "date": "2026-12-01",
+      "country": "Эстония",
+      "category": "migration",
+      "summary": "Решением правительства Эстонии от 20 ноября с 1 декабря 2026 года на шесть месяцев приостановлена работа всех пунктов пропуска на эстонско-российской сухопутной границе — Нарва-1, Нарва-2, Койдула, Лухамаа и Саатсе.",
+      "url": "https://wemove.best/journal/estonia-closes-land-border-russia-2026/",
+      "sources": [
+        {
+          "name": "Government of Estonia",
+          "url": "https://www.valitsus.ee/en/news/government-suspend-crossings-estonia-russia-road-border"
+        }
+      ]
+    },
+    {
+      "title": "Дания продлила ВНЖ по Ukraine Special Act до 17 марта 2028 года",
+      "date": "2026-10-29",
+      "country": "Дания",
+      "category": "migration",
+      "summary": "29 октября 2026 года Danish Immigration Service объявила, что ВНЖ, выданные по специальному закону для граждан Украины, автоматически продлеваются до 17 марта 2028 года при соблюдении условий программы. Мера действует для тех, кто уже получил защиту на дату объявления.",
+      "url": "https://wemove.best/journal/denmark-ukraine-permits-extension-2028/",
+      "sources": [
+        {
+          "name": "EY Tax Alert",
+          "url": "https://www.en.ey.com/en_gl/technical/tax-alerts/denmark-extends-ukraine-special-act-residence-permits-until-17-march-2028"
+        }
+      ]
+    },
+    {
+      "title": "Дания прекратила временную защиту для граждан 14 областей Украины",
+      "date": "2026-12-02",
+      "country": "Дания",
+      "category": "migration",
+      "summary": "Со 2 декабря 2026 года временная защита по Ukraine Special Act в Дании больше не предоставляется гражданам 14 областей Украины: Черкасской, Черновицкой, Ивано-Франковской, Хмельницкой, Кировоградской, Киевской (кроме города Киева), Львовской, Полтавской, Ровненской, Тернопольской, Винницкой, Волынской, Закарпатской и Житомирской — включая внутренне перемещённых лиц из этих регионов.",
+      "url": "https://wemove.best/journal/denmark-ukraine-special-act-regions-2026/",
+      "sources": [
+        {
+          "name": "Ny i Danmark (официальный портал Danish Immigration Service)",
+          "url": "https://www.nyidanmark.dk/en-GB/News-Front-Page/2026/12/New-rules-for-persons-applying-for-a-residence-permit-under-the-Ukraine-Special-Act"
+        }
+      ]
+    },
+    {
+      "title": "Госпошлины за ВНЖ в Дании выросли с 1 января 2026 года",
+      "date": "2026-01-01",
+      "country": "Дания",
+      "category": "migration",
+      "summary": "С 1 января 2026 года в Дании повышены сборы за выдачу и продление разрешений на проживание. По рабочим ВНЖ — с DKK 6 055 до DKK 6 810, по учебным — с DKK 2 255 до DKK 3 060, для сопровождающих членов семьи — с DKK 2 380 до DKK 3 080.",
+      "url": "https://wemove.best/journal/denmark-residence-fees-2026/",
+      "sources": [
+        {
+          "name": "Envoy Global News Alert",
+          "url": "https://www.envoyglobal.com/news-alert/denmark-2026-residence-permit-fees-increased/"
+        }
+      ]
+    },
+    {
+      "title": "Дания с 1 октября 2026 года изменила правила студенческих ВНЖ для не-ЕС студентов",
+      "date": "2026-10-01",
+      "country": "Дания",
+      "category": "migration",
+      "summary": "С 1 октября 2026 года в Дании вступили в силу изменённые правила выдачи и продления студенческих ВНЖ для граждан стран вне ЕС/ЕЭЗ. Скорректированы требования к финансовому обеспечению, условия подработки во время учёбы и перехода на другие схемы проживания после завершения обучения.",
+      "url": "https://wemove.best/journal/denmark-student-permit-rules-2026/",
+      "sources": [
+        {
+          "name": "Study in Denmark (официальный портал)",
+          "url": "https://studyindenmark.dk/news/new-residence-permit-rules-for-non-eu-eea-students-from-1-october-2026"
+        }
+      ]
+    },
+    {
+      "title": "Дания повысила зарплатные пороги Pay Limit Scheme: DKK 552 000 и DKK 446 000 в год",
+      "date": "2026-01-01",
+      "country": "Дания",
+      "category": "migration",
+      "summary": "С 1 января 2026 года минимальный годовой оклад по основной схеме Pay Limit в Дании повышен до DKK 552 000 (в 2025 году — DKK 514 000), по дополнительной схеме Supplementary Pay Limit — до DKK 446 000 (было DKK 415 000). Параллельно обновлены позитивные списки дефицитных профессий для специалистов с высшим и средним профессиональным образованием.",
+      "url": "https://wemove.best/journal/denmark-pay-limit-thresholds-2026/",
+      "sources": [
+        {
+          "name": "Ny i Danmark (официальный портал, суммы подтверждены)",
+          "url": "https://www.nyidanmark.dk/en-GB/You-want-to-apply/Work/Pay-limit-scheme"
+        }
+      ]
+    },
+    {
+      "title": "Чехия одобрила новый закон об иностранцах: полная цифровизация с 2029 года",
+      "date": "2026-03-16",
+      "country": "Чехия",
+      "category": "migration",
+      "summary": "16 марта 2026 года правительство Чехии утвердило новый законопроект об иностранцах и направило его в палату депутатов. Центральное содержание: полная цифровизация производств по ВНЖ через новую систему ICAS — электронные подачи и документы, личные кабинеты иностранцев с января 2029 года. Обязательная регистрация граждан ЕС при пребывании свыше 90 дней — с 2030 года.",
+      "url": "https://wemove.best/journal/czechia-foreigners-act-digitalization-2029/",
+      "sources": [
+        {
+          "name": "Brno Daily (обзор решения кабинета)",
+          "url": "https://brnodaily.com/2026/03/17/news/new-digital-system-for-foreign-residence-permits-approved-by-cabinet/"
+        }
+      ]
+    },
+    {
+      "title": "Чехия с 2026 года может аннулировать ВНЖ после трёх административных нарушений",
+      "date": "2026-01-01",
+      "country": "Чехия",
+      "category": "migration",
+      "summary": "Президент Чехии в августе 2025 года подписал поправку к закону о пребывании иностранцев; ключевые нормы действуют с 1 января 2026 года. Главное нововведение: ВНЖ может быть аннулирован после трёх вступивших в силу административных правонарушений в течение 12 последних месяцев. Проверка ведётся по Центральному реестру правонарушений; дорожные нарушения исключены.",
+      "url": "https://wemove.best/journal/czechia-residence-law-amendment-2026/",
+      "sources": [
+        {
+          "name": "Radio Prague International (обзор подписанного закона)",
+          "url": "https://english.radio.cz/czech-president-signs-stricter-asylum-and-migration-law-8860476"
+        }
+      ]
+    },
+    {
+      "title": "Хорватия: срок решения по рабочим ВНЖ вырос до 90 дней, студентам разрешили работать 25 часов",
+      "date": "2026-05-27",
+      "country": "Хорватия",
+      "category": "migration",
+      "summary": "Поправки к Закону об иностранцах Хорватии опубликованы в NN 55/2026 от 27 мая 2026 года (в силу с 8-го дня после публикации), новые формы — в постановлении NN 43/2026 от 22 апреля 2026 года.",
+      "url": "https://wemove.best/journal/croatia-residence-amendments-2026/",
+      "sources": [
+        {
+          "name": "Consilio Jus (обзор поправок NN 55/2026)",
+          "url": "https://consiliojus.com/croatia-residence-permit/"
+        }
+      ]
+    },
+    {
+      "title": "Чехия установила 90-дневный срок рассмотрения Employee Card и автопроверку интеграционного курса",
+      "date": "2026-01-01",
+      "country": "Чехия",
+      "category": "migration",
+      "summary": "С 1 января 2026 года на рассмотрение Employee Card — единого разрешения на работу и пребывание в Чехии — установлен законодательный лимит 90 дней.",
+      "url": "https://wemove.best/journal/czechia-employee-card-90-days-2026/",
+      "sources": [
+        {
+          "name": "Foreigners.cz (обзор изменений 2026 года)",
+          "url": "https://blog.foreigners.cz/czechia-2026-law-changes-foreigners/"
+        }
+      ]
+    },
+    {
+      "title": "Хорватия увеличила срок пребывания цифровых кочевников до 18 месяцев",
+      "date": "2025-03-15",
+      "country": "Хорватия",
+      "category": "migration",
+      "summary": "Поправки к Закону об иностранцах Хорватии (NN 40/2025) вступили в силу 15 марта 2025 года. Максимальный срок пребывания цифрового кочевника увеличен с 12 до 18 месяцев суммарно: начальный срок плюс продление в рамках общего лимита.",
+      "url": "https://wemove.best/journal/croatia-digital-nomad-stay-18-months-2025/",
+      "sources": [
+        {
+          "name": "Private Law Wiki (обзор поправок NN 40/2025)",
+          "url": "https://wiki.private.law/en/croatia-nomad-visa"
+        }
+      ]
+    }
+  ]
+}
