@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>International Moving, Visa & Customs News — Live Ticker and Feed | WeMove</title>
+<meta name="description" content="Latest visa, customs and relocation news with primary sources — open JSON/Markdown feed and free embeddable news ticker for websites by WeMove.">
+<style>
+  body{margin:0;background:#F4F1F1;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;color:#0B0B0B}
+  .wrap{max-width:920px;margin:0 auto;padding:32px 16px 60px}
+  header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:20px}
+  h1{font-size:28px;margin:0;letter-spacing:-.02em}
+  .links a{color:#D63A2F;font-weight:600;text-decoration:none;margin-left:14px;font-size:14px}
+  .list{margin-top:24px;display:grid;gap:12px}
+  .card{background:#fff;border-radius:12px;padding:16px 18px;border-left:4px solid #FF5043}
+  .card a{font-weight:700;color:#0B0B0B;text-decoration:none;font-size:16px}
+  .card a:hover{color:#D63A2F}
+  .meta{font-size:12.5px;color:#D63A2F;font-weight:600;margin-bottom:6px}
+  .card p{margin:8px 0 0;font-size:14px;color:#57504D;line-height:1.55}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Moving &amp; Visa News</h1>
+    <div class="links">
+      <a href="https://wemove.best/en/journal/?utm_source=github_pages&utm_medium=demo&utm_campaign=github_news" target="_blank" rel="noopener">WeMove Journal →</a>
+      <a href="https://github.com/wemove-best/relocation-news">JSON feed &amp; GitHub</a>
+    </div>
+  </header>
+
+  <div id="wm-ticker"></div>
+
+  <h2 style="margin-top:28px;font-size:20px">Latest stories</h2>
+  <div class="list" id="wm-list"></div>
+
+  <p style="margin-top:24px;font-size:13.5px;color:#57504D">
+    Free embeddable ticker and open JSON feed — instructions in the <a href="https://github.com/wemove-best/relocation-news">GitHub repository</a>. Maintained by <a href="https://wemove.best/">WeMove</a> (international relocations, 5+ years, 500+ moves).
+  </p>
+</div>
+<script src="./ticker.js"></script>
+<script>
+  WeMoveNewsTicker.mount('#wm-ticker', { lang: 'en', limit: 15 });
+  fetch('https://cdn.jsdelivr.net/gh/wemove-best/relocation-news@main/feed.json')
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      var box = document.getElementById('wm-list');
+      d.items.slice(0, 12).forEach(function(it){
+        var c = document.createElement('div'); c.className = 'card';
+        var m = document.createElement('div'); m.className = 'meta'; m.textContent = it.date + ' · ' + (it.country || '');
+        var a = document.createElement('a'); a.href = it.url; a.target = '_blank'; a.rel = 'noopener'; a.textContent = it.title;
+        var p = document.createElement('p'); p.textContent = it.summary || '';
+        c.appendChild(m); c.appendChild(a); c.appendChild(p); box.appendChild(c);
+      });
+    });
+</script>
+</body>
+</html>
